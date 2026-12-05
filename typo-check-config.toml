@@ -1,0 +1,5 @@
+[files]
+extend-exclude = [
+  "**/*_svg",
+  "**/migrations/**"
+]
